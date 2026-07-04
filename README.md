@@ -1,4 +1,4 @@
-# Engineer-statistics---2026
+# Engineer-statistics--2026
 
 2026年於成大資源系擔任工程統計助教時所編纂的講義，供大家參考使用
 [講義](https://hackmd.io/@1Qgxei8PRc6YCfj3tPnFJA/ryBeZ_FfMx/%2FDeupsxmKTfCW53zKNzB1pg)
